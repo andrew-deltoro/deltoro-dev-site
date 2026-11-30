@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:41:02.750Z",
+  "generatedAt": "2026-11-30T08:51:02.927Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,25 +7,18 @@
   "count": 10,
   "items": [
     {
+      "sym": "BTC",
+      "price": 59545,
+      "change": 1.47499,
+      "dollarVol": 25866222488,
+      "crypto": true
+    },
+    {
       "sym": "NVDA",
       "price": 150.49,
       "change": 0.7970529135967834,
-      "dollarVol": 64003231912.47,
+      "dollarVol": 24489006697.850002,
       "crypto": false
-    },
-    {
-      "sym": "SPY",
-      "price": 728.32,
-      "change": 1.6213199386075072,
-      "dollarVol": 40819430731.520004,
-      "crypto": false
-    },
-    {
-      "sym": "BTC",
-      "price": 59499,
-      "change": 1.31385,
-      "dollarVol": 25941354031,
-      "crypto": true
     },
     {
       "sym": "QQQ",
@@ -35,18 +28,18 @@
       "crypto": false
     },
     {
-      "sym": "ETH",
-      "price": 1657.84,
-      "change": 1.85803,
-      "dollarVol": 9208682029,
-      "crypto": true
+      "sym": "SPY",
+      "price": 728.32,
+      "change": 1.6213199386075072,
+      "dollarVol": 18025289274.88,
+      "crypto": false
     },
     {
-      "sym": "AAPL",
-      "price": 358.54,
-      "change": 0.8324427695596031,
-      "dollarVol": 9064496774.060001,
-      "crypto": false
+      "sym": "ETH",
+      "price": 1659.93,
+      "change": 2.09193,
+      "dollarVol": 9215290909,
+      "crypto": true
     },
     {
       "sym": "TSLA",
@@ -63,6 +56,13 @@
       "crypto": false
     },
     {
+      "sym": "AAPL",
+      "price": 358.54,
+      "change": 0.8324427695596031,
+      "dollarVol": 5945671688.320001,
+      "crypto": false
+    },
+    {
       "sym": "WIX",
       "price": 65.25,
       "change": -3.789442642288401,
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 23.3,
-      "change": -2.1419571608567747,
+      "price": 23.31,
+      "change": -2.099958000839983,
       "dollarVol": 0,
       "crypto": false
     }
