@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:31:03.379Z",
+  "generatedAt": "2026-12-02T02:41:03.247Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,24 +7,24 @@
   "count": 10,
   "items": [
     {
-      "sym": "NVDA",
-      "price": 156.67,
-      "change": 2.700753851196313,
-      "dollarVol": 31906730998.839996,
-      "crypto": false
-    },
-    {
       "sym": "QQQ",
       "price": 670.01,
       "change": 1.802020815923424,
-      "dollarVol": 30148543821.55,
+      "dollarVol": 55917781011.29,
+      "crypto": false
+    },
+    {
+      "sym": "NVDA",
+      "price": 156.67,
+      "change": 2.700753851196313,
+      "dollarVol": 45054418804.259995,
       "crypto": false
     },
     {
       "sym": "BTC",
-      "price": 59654,
-      "change": -1.07717,
-      "dollarVol": 29839063473,
+      "price": 59774,
+      "change": -0.92095,
+      "dollarVol": 29658249312,
       "crypto": true
     },
     {
@@ -35,17 +35,17 @@
       "crypto": false
     },
     {
+      "sym": "TSLA",
+      "price": 424.46,
+      "change": 2.5934788388562495,
+      "dollarVol": 18518732232.12,
+      "crypto": false
+    },
+    {
       "sym": "MSFT",
       "price": 475.46,
       "change": -2.4096880131362908,
       "dollarVol": 12699243241.18,
-      "crypto": false
-    },
-    {
-      "sym": "TSLA",
-      "price": 424.46,
-      "change": 2.5934788388562495,
-      "dollarVol": 12642763517.039999,
       "crypto": false
     },
     {
