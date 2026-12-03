@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:31:04.199Z",
+  "generatedAt": "2026-12-03T05:41:04.150Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,18 +7,18 @@
   "count": 10,
   "items": [
     {
+      "sym": "BTC",
+      "price": 57631,
+      "change": -3.82554,
+      "dollarVol": 27713632578,
+      "crypto": true
+    },
+    {
       "sym": "NVDA",
       "price": 151.72,
       "change": -3.004730852832112,
       "dollarVol": 27320958366.079998,
       "crypto": false
-    },
-    {
-      "sym": "BTC",
-      "price": 57535,
-      "change": -4.24472,
-      "dollarVol": 26916347045,
-      "crypto": true
     },
     {
       "sym": "QQQ",
@@ -57,9 +57,9 @@
     },
     {
       "sym": "ETH",
-      "price": 1616.6,
-      "change": -3.28293,
-      "dollarVol": 8485516548,
+      "price": 1617.39,
+      "change": -3.13562,
+      "dollarVol": 8737157497,
       "crypto": true
     },
     {
