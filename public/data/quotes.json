@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:11:02.498Z",
+  "generatedAt": "2026-12-05T02:21:02.304Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,59 +7,59 @@
   "count": 10,
   "items": [
     {
-      "sym": "BTC",
-      "price": 43656,
-      "change": -16.81794,
-      "dollarVol": 97958258887,
-      "crypto": true
-    },
-    {
       "sym": "NVDA",
       "price": 138.81,
       "change": -7.810320781032072,
-      "dollarVol": 44789150443.17,
+      "dollarVol": 427077667715.37,
       "crypto": false
-    },
-    {
-      "sym": "SPY",
-      "price": 728.08,
-      "change": -1.501664006060758,
-      "dollarVol": 36036580980.72,
-      "crypto": false
-    },
-    {
-      "sym": "ETH",
-      "price": 1373.59,
-      "change": -14.27667,
-      "dollarVol": 32794580772,
-      "crypto": true
     },
     {
       "sym": "QQQ",
       "price": 654.41,
       "change": -2.6407402999285887,
-      "dollarVol": 30807812701.94,
+      "dollarVol": 226273193999.91998,
+      "crypto": false
+    },
+    {
+      "sym": "BTC",
+      "price": 44461,
+      "change": -14.86664,
+      "dollarVol": 101180352064,
+      "crypto": true
+    },
+    {
+      "sym": "ETH",
+      "price": 1393.33,
+      "change": -12.95827,
+      "dollarVol": 35443869765,
+      "crypto": true
+    },
+    {
+      "sym": "SPY",
+      "price": 728.08,
+      "change": -1.501664006060758,
+      "dollarVol": 34842477358.96,
       "crypto": false
     },
     {
       "sym": "AMD",
       "price": 451.14,
       "change": -8.022214610755006,
-      "dollarVol": 14688784105.26,
+      "dollarVol": 13815892267.14,
+      "crypto": false
+    },
+    {
+      "sym": "META",
+      "price": 625.7,
+      "change": -0.2884416184602549,
+      "dollarVol": 11051805424.2,
       "crypto": false
     },
     {
       "sym": "TSLA",
       "price": 410.65,
       "change": -3.321875882851496,
-      "dollarVol": 11983406792.699999,
-      "crypto": false
-    },
-    {
-      "sym": "MSFT",
-      "price": 450,
-      "change": -3.662948770096982,
-      "dollarVol": 10233532350,
+      "dollarVol": 10885931116.25,
       "crypto": false
     },
     {
