@@ -1,90 +1,118 @@
 {
-  "generatedAt": "2026-12-07T22:00:00Z",
-  "taste": ["Avatar", "What We Do in the Shadows", "Saltburn"],
+  "generatedAt": "2026-12-07T23:15:00Z",
+  "taste": [
+    "Avatar: The Last Airbender / Korra / Seven Havens",
+    "What We Do in the Shadows",
+    "Saltburn",
+    "Pixar + Disney animation",
+    "silly 90s comedy",
+    "Eyes Wide Shut / The Usual Suspects"
+  ],
   "items": [
     {
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "kind": "film",
-      "why": "The same awe at scale — a world built to be felt, not just watched.",
+      "title": "Arcane",
+      "year": 2021,
+      "kind": "series",
+      "why": "Painterly animation and an elemental city at war — the closest thing to Korra's craft.",
       "tags": ["avatar"]
     },
     {
-      "title": "Arrival",
-      "year": 2016,
-      "kind": "film",
-      "why": "Villeneuve's quiet, emotional sci-fi: the thinking half of Avatar's wonder.",
-      "tags": ["avatar"]
-    },
-    {
-      "title": "Blade Runner 2049",
-      "year": 2017,
-      "kind": "film",
-      "why": "Enormous canvas, patient mood — a film you live inside rather than follow.",
-      "tags": ["avatar"]
-    },
-    {
-      "title": "Annihilation",
-      "year": 2018,
-      "kind": "film",
-      "why": "An alien ecology that is beautiful and wrong in equal measure.",
-      "tags": ["avatar"]
-    },
-    {
-      "title": "Wellington Paranormal",
+      "title": "The Dragon Prince",
       "year": 2018,
       "kind": "series",
-      "why": "Same universe as the film, same deadpan cops, same makers.",
-      "tags": ["wwdits"]
+      "why": "From ATLA's head writer: same warmth, same seriousness about kids and war.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "year": 2009,
+      "kind": "series",
+      "why": "Elemental alchemy, war guilt, found family — Korra's tonal cousin, better paced.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "She-Ra and the Princesses of Power",
+      "year": 2018,
+      "kind": "series",
+      "why": "Elemental princesses and a redemption arc that actually earns its ending.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023,
+      "kind": "film",
+      "why": "The most inventive animation in years — Big Hero 6 energy at full volume.",
+      "tags": ["animation"]
+    },
+    {
+      "title": "The Mitchells vs. the Machines",
+      "year": 2021,
+      "kind": "film",
+      "why": "Big Hero 6's chaos plus a family that yells at each other and loves anyway.",
+      "tags": ["animation"]
+    },
+    {
+      "title": "Puss in Boots: The Last Wish",
+      "year": 2022,
+      "kind": "film",
+      "why": "Fairy-tale world, real dread — the Inside Out trick of hiding depth in a kids film.",
+      "tags": ["animation"]
+    },
+    {
+      "title": "Encanto",
+      "year": 2021,
+      "kind": "film",
+      "why": "Emperor's New Groove warmth, a family tree, and a miracle that costs something.",
+      "tags": ["animation"]
     },
     {
       "title": "Our Flag Means Death",
       "year": 2022,
       "kind": "series",
       "why": "Taika Waititi's absurdist warmth — the WWDITS humour, only kinder.",
-      "tags": ["wwdits"]
+      "tags": ["comedy"]
     },
     {
-      "title": "Ghosts",
-      "year": 2019,
-      "kind": "series",
-      "why": "Ensemble haunted-house sitcom with exactly that silly-sincere tone.",
-      "tags": ["wwdits"]
-    },
-    {
-      "title": "The Talented Mr. Ripley",
-      "year": 1999,
+      "title": "Popstar: Never Stop Never Stopping",
+      "year": 2016,
       "kind": "film",
-      "why": "The blueprint for Saltburn: beauty, envy, and wanting someone's whole life.",
-      "tags": ["saltburn"]
+      "why": "Wayne's World's dumb-smart DNA, updated and somehow still underrated.",
+      "tags": ["comedy"]
     },
     {
-      "title": "Promising Young Woman",
-      "year": 2020,
+      "title": "Game Night",
+      "year": 2018,
       "kind": "film",
-      "why": "Glossy and savage — midnight-black comedy about manners and revenge.",
-      "tags": ["saltburn"]
+      "why": "A silly premise executed with real craft — 10 Things-era comedy energy.",
+      "tags": ["comedy"]
     },
     {
-      "title": "Triangle of Sadness",
-      "year": 2022,
+      "title": "Nightcrawler",
+      "year": 2014,
       "kind": "film",
-      "why": "Class satire that turns feral — Saltburn's chaos in broad daylight.",
-      "tags": ["saltburn"]
+      "why": "Eyes Wide Shut's unease plus Saltburn's ambition: a man filming other people's worst nights.",
+      "tags": ["dark"]
     },
     {
-      "title": "The Killing of a Sacred Deer",
-      "year": 2017,
+      "title": "Gone Girl",
+      "year": 2014,
       "kind": "film",
-      "why": "Lanthimos's unbearable politeness and dread — the unease Saltburn trades in.",
-      "tags": ["saltburn"]
+      "why": "A rotting marriage as a thriller — the Eyes Wide Shut aftertaste, plot-perfect.",
+      "tags": ["dark"]
     },
     {
-      "title": "Parasite",
-      "year": 2019,
+      "title": "Primal Fear",
+      "year": 1996,
       "kind": "film",
-      "why": "Class warfare as a thriller, with the same delicious discomfort.",
-      "tags": ["saltburn"]
+      "why": "The Usual Suspects twist pleasure, carried by a performance that sells it.",
+      "tags": ["dark"]
+    },
+    {
+      "title": "Gladiator",
+      "year": 2000,
+      "kind": "film",
+      "why": "The Odyssey's scale — a man trying to get home through an empire.",
+      "tags": ["epic"]
     }
   ],
   "upcoming": [
@@ -94,9 +122,14 @@
       "note": "Blumhouse slasher, TIFF buzz — Jane Levy and Jessica Rothe."
     },
     {
+      "title": "Seven Havens Book 2",
+      "date": "2027-05-21",
+      "note": "Avatar's next chapter on Paramount+ — three episodes at launch."
+    },
+    {
       "title": "Panic Carefully",
       "date": "2027-04-09",
-      "note": "Sam Esmail (Mr. Robot) with Julia Roberts and Elizabeth Olsen."
+      "note": "Sam Esmail with Julia Roberts and Elizabeth Olsen."
     }
   ]
 }
