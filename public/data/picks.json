@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:15:00Z",
+  "generatedAt": "2026-12-08T00:55:00Z",
   "taste": [
     "Avatar: The Last Airbender / Korra / Seven Havens",
     "What We Do in the Shadows",
@@ -13,106 +13,136 @@
       "title": "Arcane",
       "year": 2021,
       "kind": "series",
+      "cast": "Hailee Steinfeld",
       "why": "Painterly animation and an elemental city at war — the closest thing to Korra's craft.",
-      "tags": ["avatar"]
+      "tags": ["avatar"],
+      "img": "https://deltoro.dev/images/watch/arcane.jpg"
     },
     {
       "title": "The Dragon Prince",
       "year": 2018,
       "kind": "series",
+      "cast": "Aaron Ehasz, co-creator",
       "why": "From ATLA's head writer: same warmth, same seriousness about kids and war.",
-      "tags": ["avatar"]
+      "tags": ["avatar"],
+      "img": "https://deltoro.dev/images/watch/dragon-prince.jpg"
     },
     {
       "title": "Fullmetal Alchemist: Brotherhood",
       "year": 2009,
       "kind": "series",
+      "cast": "Romi Park",
       "why": "Elemental alchemy, war guilt, found family — Korra's tonal cousin, better paced.",
-      "tags": ["avatar"]
+      "tags": ["avatar"],
+      "img": "https://deltoro.dev/images/watch/fma.jpg"
     },
     {
       "title": "She-Ra and the Princesses of Power",
       "year": 2018,
       "kind": "series",
+      "cast": "Aimee Carrero",
       "why": "Elemental princesses and a redemption arc that actually earns its ending.",
-      "tags": ["avatar"]
+      "tags": ["avatar"],
+      "img": "https://deltoro.dev/images/watch/she-ra.jpg"
     },
     {
       "title": "Spider-Man: Across the Spider-Verse",
       "year": 2023,
       "kind": "film",
+      "cast": "Shameik Moore",
       "why": "The most inventive animation in years — Big Hero 6 energy at full volume.",
-      "tags": ["animation"]
+      "tags": ["animation"],
+      "img": "https://deltoro.dev/images/watch/spider-verse.jpg"
     },
     {
       "title": "The Mitchells vs. the Machines",
       "year": 2021,
       "kind": "film",
+      "cast": "Abbi Jacobson",
       "why": "Big Hero 6's chaos plus a family that yells at each other and loves anyway.",
-      "tags": ["animation"]
+      "tags": ["animation"],
+      "img": "https://deltoro.dev/images/watch/mitchells.jpg"
     },
     {
       "title": "Puss in Boots: The Last Wish",
       "year": 2022,
       "kind": "film",
+      "cast": "Antonio Banderas",
       "why": "Fairy-tale world, real dread — the Inside Out trick of hiding depth in a kids film.",
-      "tags": ["animation"]
+      "tags": ["animation"],
+      "img": "https://deltoro.dev/images/watch/puss-in-boots.jpg"
     },
     {
       "title": "Encanto",
       "year": 2021,
       "kind": "film",
+      "cast": "Stephanie Beatriz",
       "why": "Emperor's New Groove warmth, a family tree, and a miracle that costs something.",
-      "tags": ["animation"]
+      "tags": ["animation"],
+      "img": "https://deltoro.dev/images/watch/encanto.jpg"
     },
     {
       "title": "Our Flag Means Death",
       "year": 2022,
       "kind": "series",
+      "cast": "Rhys Darby",
       "why": "Taika Waititi's absurdist warmth — the WWDITS humour, only kinder.",
-      "tags": ["comedy"]
+      "tags": ["comedy"],
+      "img": "https://deltoro.dev/images/watch/our-flag.jpg"
     },
     {
       "title": "Popstar: Never Stop Never Stopping",
       "year": 2016,
       "kind": "film",
+      "cast": "Andy Samberg",
       "why": "Wayne's World's dumb-smart DNA, updated and somehow still underrated.",
-      "tags": ["comedy"]
+      "tags": ["comedy"],
+      "img": "https://deltoro.dev/images/watch/popstar.jpg"
     },
     {
       "title": "Game Night",
       "year": 2018,
       "kind": "film",
+      "cast": "Jason Bateman",
       "why": "A silly premise executed with real craft — 10 Things-era comedy energy.",
-      "tags": ["comedy"]
+      "tags": ["comedy"],
+      "img": "https://deltoro.dev/images/watch/game-night.jpg"
     },
     {
       "title": "Nightcrawler",
       "year": 2014,
       "kind": "film",
+      "cast": "Jake Gyllenhaal",
       "why": "Eyes Wide Shut's unease plus Saltburn's ambition: a man filming other people's worst nights.",
-      "tags": ["dark"]
+      "tags": ["dark"],
+      "img": "https://deltoro.dev/images/watch/nightcrawler.jpg"
     },
     {
       "title": "Gone Girl",
       "year": 2014,
       "kind": "film",
+      "cast": "Rosamund Pike",
       "why": "A rotting marriage as a thriller — the Eyes Wide Shut aftertaste, plot-perfect.",
-      "tags": ["dark"]
+      "tags": ["dark"],
+      "img": "https://deltoro.dev/images/watch/gone-girl.jpg"
     },
     {
       "title": "Primal Fear",
       "year": 1996,
       "kind": "film",
+      "cast": "Edward Norton",
       "why": "The Usual Suspects twist pleasure, carried by a performance that sells it.",
-      "tags": ["dark"]
+      "tags": ["dark"],
+      "img": "https://deltoro.dev/images/watch/primal-fear.jpg"
     },
     {
       "title": "Gladiator",
       "year": 2000,
       "kind": "film",
+      "cast": "Russell Crowe",
       "why": "The Odyssey's scale — a man trying to get home through an empire.",
-      "tags": ["epic"]
+      "tags": ["epic"],
+      "img": "https://deltoro.dev/images/watch/gladiator.jpg"
     }
   ],
   "upcoming": [
