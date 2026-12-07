@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-07T22:00:00Z",
+  "taste": ["Avatar", "What We Do in the Shadows", "Saltburn"],
+  "items": [
+    {
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "kind": "film",
+      "why": "The same awe at scale — a world built to be felt, not just watched.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Arrival",
+      "year": 2016,
+      "kind": "film",
+      "why": "Villeneuve's quiet, emotional sci-fi: the thinking half of Avatar's wonder.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "kind": "film",
+      "why": "Enormous canvas, patient mood — a film you live inside rather than follow.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Annihilation",
+      "year": 2018,
+      "kind": "film",
+      "why": "An alien ecology that is beautiful and wrong in equal measure.",
+      "tags": ["avatar"]
+    },
+    {
+      "title": "Wellington Paranormal",
+      "year": 2018,
+      "kind": "series",
+      "why": "Same universe as the film, same deadpan cops, same makers.",
+      "tags": ["wwdits"]
+    },
+    {
+      "title": "Our Flag Means Death",
+      "year": 2022,
+      "kind": "series",
+      "why": "Taika Waititi's absurdist warmth — the WWDITS humour, only kinder.",
+      "tags": ["wwdits"]
+    },
+    {
+      "title": "Ghosts",
+      "year": 2019,
+      "kind": "series",
+      "why": "Ensemble haunted-house sitcom with exactly that silly-sincere tone.",
+      "tags": ["wwdits"]
+    },
+    {
+      "title": "The Talented Mr. Ripley",
+      "year": 1999,
+      "kind": "film",
+      "why": "The blueprint for Saltburn: beauty, envy, and wanting someone's whole life.",
+      "tags": ["saltburn"]
+    },
+    {
+      "title": "Promising Young Woman",
+      "year": 2020,
+      "kind": "film",
+      "why": "Glossy and savage — midnight-black comedy about manners and revenge.",
+      "tags": ["saltburn"]
+    },
+    {
+      "title": "Triangle of Sadness",
+      "year": 2022,
+      "kind": "film",
+      "why": "Class satire that turns feral — Saltburn's chaos in broad daylight.",
+      "tags": ["saltburn"]
+    },
+    {
+      "title": "The Killing of a Sacred Deer",
+      "year": 2017,
+      "kind": "film",
+      "why": "Lanthimos's unbearable politeness and dread — the unease Saltburn trades in.",
+      "tags": ["saltburn"]
+    },
+    {
+      "title": "Parasite",
+      "year": 2019,
+      "kind": "film",
+      "why": "Class warfare as a thriller, with the same delicious discomfort.",
+      "tags": ["saltburn"]
+    }
+  ],
+  "upcoming": [
+    {
+      "title": "River",
+      "date": "2027-01-15",
+      "note": "Blumhouse slasher, TIFF buzz — Jane Levy and Jessica Rothe."
+    },
+    {
+      "title": "Panic Carefully",
+      "date": "2027-04-09",
+      "note": "Sam Esmail (Mr. Robot) with Julia Roberts and Elizabeth Olsen."
+    }
+  ]
+}
