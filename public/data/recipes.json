@@ -1,41 +1,47 @@
 {
-  "generatedAt": "2026-12-07T23:15:00Z",
+  "generatedAt": "2026-12-08T00:40:00Z",
   "items": [
     {
       "title": "Red lentil bread",
       "time": "45 min",
-      "why": "Two ingredients, no flour, high protein. Blend, spread, bake — good with soup or a fried egg substitute.",
-      "tags": ["bread", "from your notes"]
+      "why": "Two ingredients, no flour, high protein. Blend, spread, bake — good with soup.",
+      "tags": ["bread", "from your notes"],
+      "img": "https://deltoro.dev/images/food/lentil-bread.jpg"
     },
     {
       "title": "Vegan smash burgers + oven fries",
       "time": "40 min",
       "why": "Black bean or lentil patties, pressed thin in a hot pan, with crispy oven fries. The fun one.",
-      "tags": ["dinner", "from your notes"]
+      "tags": ["dinner", "from your notes"],
+      "img": "https://deltoro.dev/images/food/smash-burger.jpg"
     },
     {
       "title": "Tahini chocolate chunk cookies",
       "time": "30 min",
-      "why": "The vegan cookie that convinces skeptics — tahini gives it the brown-butter depth butter would have.",
-      "tags": ["dessert", "from your notes"]
+      "why": "The vegan cookie that convinces skeptics — tahini gives it the brown-butter depth.",
+      "tags": ["dessert", "from your notes"],
+      "img": "https://deltoro.dev/images/food/tahini-cookies.jpg"
     },
     {
       "title": "Crispy tofu katsu curry",
       "time": "50 min",
-      "why": "Panko tofu, Japanese curry roux (check the box), rice. Loudly satisfying and easy to get right.",
-      "tags": ["dinner"]
+      "why": "Panko tofu, Japanese curry roux (check the box), rice. Loudly satisfying and hard to get wrong.",
+      "tags": ["dinner"],
+      "img": "https://deltoro.dev/images/food/katsu-curry.jpg"
     },
     {
-      "title": "Chickpea shakshuka",
-      "time": "30 min",
-      "why": "Tomato, peppers, cumin, chickpeas instead of eggs. One pan, bread required.",
-      "tags": ["brunch", "quick"]
+      "title": "Chana masala",
+      "time": "35 min",
+      "why": "Chickpeas, tomato, ginger, garam masala. One pot, cheap, and better the next day.",
+      "tags": ["dinner", "batch"],
+      "img": "https://deltoro.dev/images/food/chana-masala.jpg"
     },
     {
       "title": "Peanut sesame noodles",
       "time": "15 min",
       "why": "The 15-minute dinner for nights when nobody wants to cook. Peanut butter, soy, chili crisp.",
-      "tags": ["quick", "weeknight"]
+      "tags": ["quick", "weeknight"],
+      "img": "https://deltoro.dev/images/food/peanut-noodles.jpg"
     },
     {
       "title": "Mushroom risotto",
