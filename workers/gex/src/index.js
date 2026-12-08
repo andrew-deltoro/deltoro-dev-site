@@ -72,10 +72,13 @@ function summarize(contracts, spot, source, asOf, underlying) {
     const dex = c.delta * c.oi * spot * (c.type === "call" ? 1 : -1);
     netGex += gex;
     netDex += dex;
-    const row = byStrike.get(c.strike) || { strike: c.strike, gex: 0, dex: 0, oi: 0, callOi: 0, putOi: 0, callVolume: 0, putVolume: 0, contracts: 0 };
+    const row = byStrike.get(c.strike) || { strike: c.strike, gex: 0, dex: 0, oi: 0, volGex: 0, callOi: 0, putOi: 0, callVolume: 0, putVolume: 0, contracts: 0 };
     row.gex += gex;
     row.dex += dex;
     row.oi += c.oi;
+    // Volume-weighted GEX: separates today's fresh positioning from legacy OI, so
+    // a wall that is actually being traded stands out from one that is just old.
+    row.volGex += c.gamma * (Number(c.volume) || 0) * 100 * spot * spot * 0.01 * (c.type === "call" ? 1 : -1);
     if (c.type === "call") { row.callOi += c.oi; row.callVolume += c.volume || 0; }
     else { row.putOi += c.oi; row.putVolume += c.volume || 0; }
     row.contracts++;
@@ -152,6 +155,21 @@ function summarize(contracts, spot, source, asOf, underlying) {
     putOiWallDetail: putOiWall,
     grossGex,
     topStrikes: [...strikes].sort((a, b) => Math.abs(b.gex) - Math.abs(a.gex)).slice(0, 10),
+    // Strike ladder for the profile strip: strikes within +-6% of spot, capped at
+    // 41 and ordered by strike so the UI can draw it straight down the page.
+    profileStrikes: (() => {
+      const near = strikes.filter((r) => spot > 0 && Math.abs(r.strike - spot) / spot <= 0.06);
+      const list = (near.length ? near : strikes).slice();
+      const picked = list.length > 41
+        ? list.sort((a, b) => Math.abs(a.strike - spot) - Math.abs(b.strike - spot)).slice(0, 41)
+        : list;
+      return picked
+        .sort((a, b) => a.strike - b.strike)
+        .map((r) => ({
+          strike: r.strike, gex: r.gex, volGex: r.volGex, dex: r.dex, oi: r.oi,
+          callOi: r.callOi, putOi: r.putOi, callVolume: r.callVolume, putVolume: r.putVolume,
+        }));
+    })(),
     wall: (() => {
       const top = [...strikes].sort((a, b) => Math.abs(b.gex) - Math.abs(a.gex))[0];
       return top ? {
