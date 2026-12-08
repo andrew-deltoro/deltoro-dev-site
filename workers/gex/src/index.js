@@ -229,10 +229,17 @@ function summarize(contracts, spot, source, asOf, underlying) {
     })(),
     wall: (() => {
       const top = [...strikes].sort((a, b) => Math.abs(b.gex) - Math.abs(a.gex))[0];
-      return top ? {
+      if (!top) return null;
+      // 5c proxy: there is no options tape, so concentration of traded volume at the
+      // wall strike is the closest available stand-in for "unusual activity there".
+      const totalVol = strikes.reduce((s, r) => s + (r.callVolume || 0) + (r.putVolume || 0), 0);
+      const wallVol = (top.callVolume || 0) + (top.putVolume || 0);
+      return {
         strike: top.strike, gex: top.gex, oi: top.oi, side: top.gex >= 0 ? "CALL" : "PUT",
         grossShare: grossGex ? Math.abs(top.gex) / grossGex : 0,
-      } : null;
+        volume: wallVol,
+        volShare: totalVol > 0 ? wallVol / totalVol : null,
+      };
     })(),
     deltaOutlier: (() => {
       const top = [...strikes].sort((a, b) => Math.abs(b.dex) - Math.abs(a.dex))[0];
