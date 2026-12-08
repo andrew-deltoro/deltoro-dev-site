@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:01:02.774Z",
+  "generatedAt": "2026-12-08T16:11:02.437Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,72 +7,72 @@
   "count": 10,
   "items": [
     {
-      "sym": "BTC",
-      "price": 46415,
-      "change": -2.46692,
-      "dollarVol": 32853592648,
-      "crypto": true
-    },
-    {
-      "sym": "ETH",
-      "price": 1412.92,
-      "change": -4.05795,
-      "dollarVol": 11214056931,
-      "crypto": true
-    },
-    {
       "sym": "NVDA",
-      "price": 129.61,
-      "change": -0.9627874990448466,
-      "dollarVol": 10369320772.980001,
+      "price": 129.525,
+      "change": -1.0277374493772438,
+      "dollarVol": 80229901049.925,
       "crypto": false
     },
     {
       "sym": "QQQ",
-      "price": 644.86,
-      "change": 0.10866865375062802,
-      "dollarVol": 7814216797.7,
+      "price": 644.76,
+      "change": 0.09314456035767865,
+      "dollarVol": 70857996959.52,
+      "crypto": false
+    },
+    {
+      "sym": "BTC",
+      "price": 46361,
+      "change": -3.28443,
+      "dollarVol": 33764304186,
+      "crypto": true
+    },
+    {
+      "sym": "TSLA",
+      "price": 356.53,
+      "change": -3.1484298598283256,
+      "dollarVol": 17396118375.8,
+      "crypto": false
+    },
+    {
+      "sym": "ETH",
+      "price": 1411.58,
+      "change": -4.36805,
+      "dollarVol": 11167042063,
+      "crypto": true
+    },
+    {
+      "sym": "MSFT",
+      "price": 467.84,
+      "change": 2.021501624615649,
+      "dollarVol": 9139759199.359999,
+      "crypto": false
+    },
+    {
+      "sym": "AMZN",
+      "price": 257.41,
+      "change": 0.8422784611768528,
+      "dollarVol": 8521760116.85,
       "crypto": false
     },
     {
       "sym": "SPY",
-      "price": 720.025,
-      "change": -0.15461630196633233,
-      "dollarVol": 6440155608.75,
-      "crypto": false
-    },
-    {
-      "sym": "TSLA",
-      "price": 356.11,
-      "change": -3.2625230902966402,
-      "dollarVol": 5836600879.02,
-      "crypto": false
-    },
-    {
-      "sym": "META",
-      "price": 659.01,
-      "change": 1.2926529357516088,
-      "dollarVol": 4951927010.91,
-      "crypto": false
-    },
-    {
-      "sym": "MSFT",
-      "price": 467.65,
-      "change": 1.9800684737335594,
-      "dollarVol": 3466899424.85,
+      "price": 720.03,
+      "change": -0.15392295532074407,
+      "dollarVol": 6982170511.65,
       "crypto": false
     },
     {
       "sym": "WIX",
-      "price": 63.047,
-      "change": 0.09049055405619154,
-      "dollarVol": 4273577.848,
+      "price": 62.45,
+      "change": -0.857278933163993,
+      "dollarVol": 5518082,
       "crypto": false
     },
     {
       "sym": "VIX",
-      "price": 23.36,
-      "change": 0.4299226139294835,
+      "price": 23.18,
+      "change": -0.3439380911436021,
       "dollarVol": 0,
       "crypto": false
     }
