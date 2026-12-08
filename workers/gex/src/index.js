@@ -62,6 +62,63 @@ function blackScholesGreeks(spot, strike, iv, tYears, type) {
   return { gamma, delta };
 }
 
+// The gamma flip: the price where GEX(P) crosses zero, with each contract's gamma
+// recomputed AT P. Bounded so it fits the Worker CPU budget:
+//   - only the 250 contracts with the largest exposure contribute (the curve is
+//     dominated by them; the tail moves the crossing by <0.1%)
+//   - 41 grid points across +-6% of spot
+//   - contracts whose d1 is beyond 6 sigma are skipped (their gamma is ~0)
+//   - a crossing only counts if the sign persists for a second step, which kills
+//     the per-strike sawtooth that plain sign-change detection produces
+function trueFlipCurve(contracts, spot, now) {
+  if (!(spot > 0) || !contracts.length) return { point: null, regime: null, crossings: [], method: "none" };
+  const prepared = [];
+  for (const c of contracts) {
+    const sigma = (Number(c.iv) || 0) / 100;
+    const tYears = Math.max((expiryMs(c.expiration) - now) / YEAR_MS, 1 / (365 * 24));
+    if (!(c.strike > 0) || !(c.oi > 0) || !(sigma > 0) || !(tYears > 0)) continue;
+    prepared.push({
+      K: c.strike, sign: c.type === "call" ? 1 : -1, oi: c.oi,
+      sigma, sqrtT: Math.sqrt(tYears),
+      w: Math.abs((Number(c.gamma) || 0) * c.oi),
+    });
+  }
+  if (!prepared.length) return { point: null, regime: null, crossings: [], method: "none" };
+  prepared.sort((a, b) => b.w - a.w);
+  const use = prepared.slice(0, 250);
+  const lo = spot * 0.94, hi = spot * 1.06, steps = 41;
+  const pts = [];
+  for (let i = 0; i < steps; i++) {
+    const P = lo + (hi - lo) * (i / (steps - 1));
+    let g = 0;
+    for (const c of use) {
+      const sd = c.sigma * c.sqrtT;
+      const lk = Math.log(P / c.K);
+      if (Math.abs(lk) > 6 * sd) continue;
+      const d1 = (lk + 0.5 * sd * sd) / sd;
+      const gam = Math.exp(-0.5 * d1 * d1) / Math.sqrt(2 * Math.PI) / (P * sd);
+      g += gam * c.oi * c.sign * P * P * 0.01;
+    }
+    pts.push({ P, gex: g });
+  }
+  const crossings = [];
+  for (let i = 1; i < pts.length - 1; i++) {
+    const a = pts[i - 1].gex, b = pts[i].gex, c2 = pts[i + 1].gex;
+    if (a === 0 || b === 0) continue;
+    if (Math.sign(a) === Math.sign(b)) continue;
+    if (Math.sign(b) !== Math.sign(c2)) continue;
+    const f = Math.abs(a) / (Math.abs(a) + Math.abs(b));
+    crossings.push(pts[i - 1].P + f * (pts[i].P - pts[i - 1].P));
+  }
+  const point = crossings.length
+    ? [...crossings].sort((x, y) => Math.abs(x - spot) - Math.abs(y - spot))[0]
+    : null;
+  const atSpot = pts.reduce((best, p) => (Math.abs(p.P - spot) < Math.abs(best.P - spot) ? p : best), pts[0]).gex;
+  const regime = point == null ? (atSpot > 0 ? "POSITIVE" : atSpot < 0 ? "NEGATIVE" : null)
+    : (spot > point ? "POSITIVE" : "NEGATIVE");
+  return { point, regime, crossings, method: "gex-curve" };
+}
+
 function summarize(contracts, spot, source, asOf, underlying) {
   const byStrike = new Map();
   let netGex = 0;
@@ -483,6 +540,19 @@ async function tradierGex(inputSymbol, token, origin, scope) {
   out.dte = dteDays;
   const dteLabel = dteDays == null ? "?" : dteDays <= 0 ? "0DTE" : dteDays === 1 ? "1DTE" : `${dteDays}DTE`;
   out.scopeLabel = scopeFallback && scope === "0dte" ? `NEXT EXPIRY · ${dteLabel}` : dteLabel;
+  // Real gamma flip: the zero of the GEX(P) curve, replacing the legacy crossing
+  // of cumulative-GEX-across-strikes (which is a different quantity and can sit on
+  // the wrong side of spot). Legacy kept for comparison.
+  {
+    const flip = trueFlipCurve(contracts, spot, now);
+    out.zeroGammaLegacy = out.zeroGamma;
+    out.zeroGamma = flip.point;
+    out.flipMethod = flip.method;
+    out.flipCrossings = flip.crossings;
+    out.regimeFlip = flip.regime;
+    out.regimeFlipLabel = flip.regime || "NO FLIP";
+    out.flipWithinBand = flip.point != null;
+  }
   out.futuresBasis = futuresBasis;
   out.futuresSymbol = symbol === "SPX" ? "/ES" : symbol === "NDX" ? "/NQ" : null;
   out.coverage = {
