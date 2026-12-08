@@ -1,0 +1,19 @@
+name = "deltoro-gex"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+workers_dev = true
+
+routes = [
+  { pattern = "api.deltoro.dev", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "deltoro-gex"
+database_id = "6c66891e-80ba-4a66-b6a1-f6c10861406c"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[observability]
+enabled = true
