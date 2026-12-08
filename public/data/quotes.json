@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:01:03.156Z",
+  "generatedAt": "2026-12-08T21:11:02.879Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -17,35 +17,35 @@
       "sym": "NVDA",
       "price": 129.86,
       "change": -0.771758233361344,
-      "dollarVol": 164742829706.26,
+      "dollarVol": 166308926242.50003,
       "crypto": false
     },
     {
       "sym": "TSLA",
       "price": 364.7,
       "change": -0.9290448766706552,
-      "dollarVol": 54105538233.6,
+      "dollarVol": 54937927325.4,
       "crypto": false
     },
     {
       "sym": "SPY",
       "price": 724.37,
       "change": 0.44790193305045045,
-      "dollarVol": 51562311785.45,
+      "dollarVol": 51306702619.18,
       "crypto": false
     },
     {
       "sym": "BTC",
-      "price": 47463,
-      "change": -0.39177,
-      "dollarVol": 32072676046,
+      "price": 47486,
+      "change": -0.42879,
+      "dollarVol": 33072734840,
       "crypto": true
     },
     {
       "sym": "GOOGL",
       "price": 284.55,
       "change": -1.112076455256295,
-      "dollarVol": 21339477822.600002,
+      "dollarVol": 21339714568.2,
       "crypto": false
     },
     {
@@ -59,7 +59,7 @@
       "sym": "AMZN",
       "price": 259.43,
       "change": 1.6336284572592712,
-      "dollarVol": 16880072120.57,
+      "dollarVol": 16880124266,
       "crypto": false
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 21.59,
-      "change": -7.179707652622534,
+      "price": 21.57,
+      "change": -7.2656921754084305,
       "dollarVol": 0,
       "crypto": false
     }
