@@ -235,8 +235,11 @@ function summarize(contracts, spot, source, asOf, underlying) {
     // Strike ladder for the profile strip: strikes within +-6% of spot, capped at
     // 41 and ordered by strike so the UI can draw it straight down the page.
     profileStrikes: (() => {
+      // Strikes within +-6% of spot, but a coarse chain (5- or 10-point spacing on a
+      // low-priced name) can leave only one strike inside that band, which makes the
+      // ladder undrawable. Fall back to the nearest strikes by distance instead.
       const near = strikes.filter((r) => spot > 0 && Math.abs(r.strike - spot) / spot <= 0.06);
-      const list = (near.length ? near : strikes).slice();
+      const list = (near.length >= 5 ? near : [...strikes].sort((a, b) => Math.abs(a.strike - spot) - Math.abs(b.strike - spot)).slice(0, 12)).slice();
       const picked = list.length > 41
         ? list.sort((a, b) => Math.abs(a.strike - spot) - Math.abs(b.strike - spot)).slice(0, 41)
         : list;
