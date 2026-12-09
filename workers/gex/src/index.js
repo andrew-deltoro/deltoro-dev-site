@@ -243,6 +243,12 @@ function summarize(contracts, spot, source, asOf, underlying) {
       const picked = list.length > 41
         ? list.sort((a, b) => Math.abs(a.strike - spot) - Math.abs(b.strike - spot)).slice(0, 41)
         : list;
+      // Always include the dominant strikes. A wall outside the +-6% window used to be
+      // omitted from the ladder, so the UI drew it clamped at the chart edge or not at
+      // all (MRVL: wall at 160, ladder topped out at 157.5). The wall must be a bar.
+      const have = new Set(picked.map((r) => r.strike));
+      const must = [...strikes].sort((a, b) => Math.abs(b.gex) - Math.abs(a.gex)).slice(0, 4);
+      for (const r of must) if (!have.has(r.strike)) { picked.push(r); have.add(r.strike); }
       return picked
         .sort((a, b) => a.strike - b.strike)
         .map((r) => ({
