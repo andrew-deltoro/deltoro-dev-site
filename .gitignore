@@ -19,3 +19,7 @@ dist/
 /docs/coachella-valley-target-list.html
 /docs/coachella-valley-target-list.pdf
 *.~lock.*#
+
+# Cloudflare Worker local secrets
+.dev.vars
+.wrangler/

@@ -427,6 +427,15 @@ async function tradierGex(inputSymbol, token, origin, scope) {
   } else if (scope === "nearest") {
     chosen = future.slice(0, 1);
     scopeFallback = true;
+  } else if (scope === "window") {
+    // A Friday-only name has no same-day expiry, so a single chain describes one thin
+    // slice of its positioning. Aggregate the next few expiries instead (up to 45 days),
+    // and each contract keeps its own time-to-expiry in the gamma calculation, so the
+    // nearest expiry still dominates the profile.
+    const cutoff = now + 45 * 86400000;
+    chosen = future.filter((d) => expiryMs(d) <= cutoff).slice(0, 5);
+    if (!chosen.length) chosen = future.slice(0, 1);
+    scopeFallback = false;
   } else {
     chosen = future.slice(0, 6);
     scopeFallback = false;
@@ -567,7 +576,9 @@ async function tradierGex(inputSymbol, token, origin, scope) {
   })();
   out.dte = dteDays;
   const dteLabel = dteDays == null ? "?" : dteDays <= 0 ? "0DTE" : dteDays === 1 ? "1DTE" : `${dteDays}DTE`;
-  out.scopeLabel = scopeFallback && scope === "0dte" ? `NEXT EXPIRY - ${dteLabel}` : dteLabel;
+  out.scopeLabel = scope === "window"
+    ? `MULTI ${chosen.length} EXPIRY (<=45d)`
+    : scopeFallback && scope === "0dte" ? `NEXT EXPIRY - ${dteLabel}` : dteLabel;
   // Real gamma flip: the zero of the GEX(P) curve, replacing the legacy crossing
   // of cumulative-GEX-across-strikes (which is a different quantity and can sit on
   // the wrong side of spot). Legacy kept for comparison.
@@ -783,7 +794,7 @@ export default {
       const symbol = (url.searchParams.get("symbol") || "").trim().toUpperCase();
       if (!symbol) return json({ ok: false, error: "symbol_required" }, 400, origin);
       const scope = (url.searchParams.get("scope") || "all").toLowerCase();
-      const safeScope = ["0dte", "nearest", "all"].includes(scope) ? scope : "all";
+      const safeScope = ["0dte", "nearest", "window", "all"].includes(scope) ? scope : "all";
       const cache = typeof caches !== "undefined" ? caches.default : null;
       const cacheUrl = new URL(request.url);
       cacheUrl.searchParams.set("_origin", origin || "none");
