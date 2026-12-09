@@ -591,6 +591,14 @@ async function tradierGex(inputSymbol, token, origin, scope) {
     out.regimeFlip = flip.regime;
     out.regimeFlipLabel = flip.regime || "NO FLIP";
     out.flipWithinBand = flip.point != null;
+    // A single crossing is a real boundary. Several crossings inside the band mean the
+    // curve is sawtoothing and the "point" is just the closest of many - reporting it as
+    // one number implies a precision it does not have. Expose that so the UI can say so.
+    out.zeroGammaCrossings = flip.crossings.length;
+    out.zeroGammaRange = flip.crossings.length
+      ? [Math.min(...flip.crossings), Math.max(...flip.crossings)]
+      : null;
+    out.zeroGammaStable = flip.crossings.length === 1;
   }
   out.futuresBasis = futuresBasis;
   out.futuresSymbol = symbol === "SPX" ? "/ES" : symbol === "NDX" ? "/NQ" : null;
