@@ -129,15 +129,24 @@ function summarize(contracts, spot, source, asOf, underlying) {
     const dex = c.delta * c.oi * spot * (c.type === "call" ? 1 : -1);
     netGex += gex;
     netDex += dex;
-    const row = byStrike.get(c.strike) || { strike: c.strike, gex: 0, dex: 0, oi: 0, volGex: 0, callOi: 0, putOi: 0, callVolume: 0, putVolume: 0, contracts: 0 };
+    const row = byStrike.get(c.strike) || { strike: c.strike, gex: 0, dex: 0, oi: 0, volGex: 0, callOi: 0, putOi: 0, callVolume: 0, putVolume: 0, callGex: 0, putGex: 0, callVolGex: 0, putVolGex: 0, contracts: 0 };
     row.gex += gex;
     row.dex += dex;
     row.oi += c.oi;
     // Volume-weighted GEX: separates today's fresh positioning from legacy OI, so
     // a wall that is actually being traded stands out from one that is just old.
-    row.volGex += c.gamma * (Number(c.volume) || 0) * 100 * spot * spot * 0.01 * (c.type === "call" ? 1 : -1);
-    if (c.type === "call") { row.callOi += c.oi; row.callVolume += c.volume || 0; }
-    else { row.putOi += c.oi; row.putVolume += c.volume || 0; }
+    const volGex = c.gamma * (Number(c.volume) || 0) * 100 * spot * spot * 0.01 * (c.type === "call" ? 1 : -1);
+    row.volGex += volGex;
+    // Split each strike by dealer side instead of netting it away. A call wall
+    // (+gamma, pins) and a put wall (-gamma, amplifies) at the same strike cancel
+    // inside gex, which hides exactly the thing the trade depends on.
+    if (c.type === "call") {
+      row.callGex += gex; row.callVolGex += volGex;
+      row.callOi += c.oi; row.callVolume += c.volume || 0;
+    } else {
+      row.putGex += gex; row.putVolGex += volGex;
+      row.putOi += c.oi; row.putVolume += c.volume || 0;
+    }
     row.contracts++;
     byStrike.set(c.strike, row);
   }
@@ -166,6 +175,12 @@ function summarize(contracts, spot, source, asOf, underlying) {
   const callOiWall = strikes.filter((r) => r.callOi > 0).sort((a, b) => b.callOi - a.callOi)[0] || null;
   const putOiWall = strikes.filter((r) => r.putOi > 0).sort((a, b) => b.putOi - a.putOi)[0] || null;
   const grossGex = strikes.reduce((s, r) => s + Math.abs(r.gex), 0);
+  const posGex = strikes.reduce((s, r) => s + (r.callGex || 0), 0);
+  const negGex = strikes.reduce((s, r) => s + (r.putGex || 0), 0);
+  const posVolGex = strikes.reduce((s, r) => s + (r.callVolGex || 0), 0);
+  const negVolGex = strikes.reduce((s, r) => s + (r.putVolGex || 0), 0);
+  const callGexWall = strikes.filter((r) => r.callGex > 0).sort((a, b) => b.callGex - a.callGex)[0] || null;
+  const putGexWall = strikes.filter((r) => r.putGex < 0).sort((a, b) => a.putGex - b.putGex)[0] || null;
   const near5Gex = strikes.filter((r) => Math.abs(r.strike - spot) / spot <= 0.05)
     .reduce((s, r) => s + Math.abs(r.gex), 0);
   const near5Share = grossGex ? near5Gex / grossGex : 0;
@@ -211,6 +226,11 @@ function summarize(contracts, spot, source, asOf, underlying) {
     callOiWallDetail: callOiWall,
     putOiWallDetail: putOiWall,
     grossGex,
+    posGex, negGex, posVolGex, negVolGex,
+    callGexWall: callGexWall ? callGexWall.strike : null,
+    putGexWall: putGexWall ? putGexWall.strike : null,
+    callGexWallDetail: callGexWall,
+    putGexWallDetail: putGexWall,
     topStrikes: [...strikes].sort((a, b) => Math.abs(b.gex) - Math.abs(a.gex)).slice(0, 10),
     // Strike ladder for the profile strip: strikes within +-6% of spot, capped at
     // 41 and ordered by strike so the UI can draw it straight down the page.
@@ -225,6 +245,7 @@ function summarize(contracts, spot, source, asOf, underlying) {
         .map((r) => ({
           strike: r.strike, gex: r.gex, volGex: r.volGex, dex: r.dex, oi: r.oi,
           callOi: r.callOi, putOi: r.putOi, callVolume: r.callVolume, putVolume: r.putVolume,
+          callGex: r.callGex, putGex: r.putGex, callVolGex: r.callVolGex, putVolGex: r.putVolGex,
         }));
     })(),
     wall: (() => {
@@ -546,7 +567,7 @@ async function tradierGex(inputSymbol, token, origin, scope) {
   })();
   out.dte = dteDays;
   const dteLabel = dteDays == null ? "?" : dteDays <= 0 ? "0DTE" : dteDays === 1 ? "1DTE" : `${dteDays}DTE`;
-  out.scopeLabel = scopeFallback && scope === "0dte" ? `NEXT EXPIRY · ${dteLabel}` : dteLabel;
+  out.scopeLabel = scopeFallback && scope === "0dte" ? `NEXT EXPIRY - ${dteLabel}` : dteLabel;
   // Real gamma flip: the zero of the GEX(P) curve, replacing the legacy crossing
   // of cumulative-GEX-across-strikes (which is a different quantity and can sit on
   // the wrong side of spot). Legacy kept for comparison.
