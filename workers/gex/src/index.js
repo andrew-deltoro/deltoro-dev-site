@@ -807,6 +807,60 @@ export default {
       }
     }
 
+    // Liquidation ladder proxy. Proliquid exposes it without auth but without CORS, so a
+    // browser cannot read it directly. Reshaped to the two facts that matter: the nearest
+    // big cluster each side of price, and how much is stacked there.
+    if (url.pathname === "/liq") {
+      const coin = (url.searchParams.get("symbol") || "BTC").trim().toUpperCase();
+      const supported = ["BTC", "ETH", "SOL"];
+      if (!supported.includes(coin)) return json({ ok: false, error: "unsupported_coin", supported }, 400, origin);
+      const cache = typeof caches !== "undefined" ? caches.default : null;
+      const cacheKey = new Request("https://liq.cache/" + coin, { method: "GET" });
+      if (cache) {
+        const hit = await cache.match(cacheKey);
+        if (hit) return hit;
+      }
+      try {
+        const upstream = await fetch("https://app.proliquid.xyz/api/liquidations/" + coin, { headers: { accept: "application/json" } });
+        if (!upstream.ok) return json({ ok: false, error: "upstream_" + upstream.status }, 502, origin);
+        const j = await upstream.json();
+        const px = Number(j.price) || 0;
+        if (!(px > 0)) return json({ ok: false, error: "no_price" }, 502, origin);
+        const near = (arr) => {
+          const rows = (arr || [])
+            .filter((x) => Array.isArray(x) && Number(x[0]) > 0 && Number(x[1]) > 0)
+            .map((x) => ({ px: Number(x[0]), size: Number(x[1]), bp: (Number(x[0]) / px - 1) * 1e4 }))
+            .filter((x) => Math.abs(x.bp) <= 300);
+          if (!rows.length) return null;
+          const best = rows.reduce((a, b) => (b.size > a.size ? b : a));
+          const total = rows.reduce((s, x) => s + x.size, 0);
+          return {
+            px: best.px,
+            bp: Math.round(best.bp),
+            size: +best.size.toFixed(2),
+            totalSize: +total.toFixed(2),
+            totalNotional: Math.round(total * px),
+          };
+        };
+        const out = json({
+          ok: true, coin, price: px, bound: j.percentageBound,
+          long: near(j.long), short: near(j.short), source: "proliquid",
+          note: "Liquidation clusters within 3% of price. Not dealer positioning.",
+        }, 200, origin);
+        if (cache) {
+          const headers = new Headers(out.headers);
+          headers.set("Cache-Control", "public, max-age=60");
+          const cached = new Response(out.clone().body, { status: 200, headers });
+          const put = cache.put(cacheKey, cached.clone());
+          if (ctx) ctx.waitUntil(put); else await put;
+          return cached;
+        }
+        return out;
+      } catch (e) {
+        return json({ ok: false, error: "liq_fetch_failed", detail: String((e && e.message) || e) }, 502, origin);
+      }
+    }
+
     if (url.pathname === "/gex") {
       const symbol = (url.searchParams.get("symbol") || "").trim().toUpperCase();
       if (!symbol) return json({ ok: false, error: "symbol_required" }, 400, origin);
