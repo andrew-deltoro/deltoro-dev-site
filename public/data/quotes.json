@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:51:02.186Z",
+  "generatedAt": "2026-12-10T10:01:11.079Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,58 +8,58 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 47900,
-      "change": -0.51828,
-      "dollarVol": 43534040791,
+      "price": 47753,
+      "change": -0.86374,
+      "dollarVol": 43559479949,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1461.22,
-      "change": 1.76881,
-      "dollarVol": 13925698113,
+      "price": 1460.5,
+      "change": 1.69621,
+      "dollarVol": 14009366900,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 59.77,
-      "change": -0.60334,
-      "dollarVol": 3990374791,
+      "price": 59.64,
+      "change": -1.04175,
+      "dollarVol": 3956963910,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.801335,
-      "change": 0.70992,
-      "dollarVol": 1861548426,
+      "price": 0.799612,
+      "change": 0.33432,
+      "dollarVol": 1983546991,
       "crypto": true
     },
     {
       "sym": "HYPE",
-      "price": 62.64,
-      "change": 3.73201,
-      "dollarVol": 1130540751,
+      "price": 62.2,
+      "change": 2.64598,
+      "dollarVol": 1123521394,
       "crypto": true
     },
     {
       "sym": "ZEC",
-      "price": 782.6,
-      "change": 3.28023,
-      "dollarVol": 973995265,
+      "price": 780.41,
+      "change": 3.18366,
+      "dollarVol": 1002066130,
       "crypto": true
     },
     {
       "sym": "BNB",
-      "price": 444.83,
-      "change": -0.58269,
-      "dollarVol": 862173026,
+      "price": 443.74,
+      "change": -0.92593,
+      "dollarVol": 855571006,
       "crypto": true
     },
     {
       "sym": "NEAR",
-      "price": 2.76,
-      "change": -1.12945,
-      "dollarVol": 688991319,
+      "price": 2.75,
+      "change": -1.72948,
+      "dollarVol": 682218065,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 21.6,
-      "change": 4.196816208393637,
+      "price": 21.37,
+      "change": 3.087313072841295,
       "dollarVol": 0,
       "crypto": false
     }
