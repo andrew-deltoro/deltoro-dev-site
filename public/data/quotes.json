@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:51:03.777Z",
+  "generatedAt": "2026-12-11T11:01:03.452Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,37 +8,37 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 46821,
-      "change": -2.08882,
-      "dollarVol": 30468296636,
+      "price": 46856,
+      "change": -2.18184,
+      "dollarVol": 30538633196,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1459.76,
-      "change": -0.35546,
-      "dollarVol": 9070179530,
+      "price": 1460.51,
+      "change": -0.46424,
+      "dollarVol": 9106209533,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 57.32,
-      "change": -3.92923,
-      "dollarVol": 2489253141,
+      "price": 57.35,
+      "change": -4.00057,
+      "dollarVol": 2484295911,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.780244,
-      "change": -2.23497,
-      "dollarVol": 1135265690,
+      "price": 0.779858,
+      "change": -2.35523,
+      "dollarVol": 1139529188,
       "crypto": true
     },
     {
       "sym": "HYPE",
-      "price": 59.11,
-      "change": -5.49032,
-      "dollarVol": 782726600,
+      "price": 59.25,
+      "change": -5.41654,
+      "dollarVol": 786800402,
       "crypto": true
     },
     {
@@ -50,16 +50,16 @@
     },
     {
       "sym": "ZEC",
-      "price": 723.73,
-      "change": -7.7988,
-      "dollarVol": 601533442,
+      "price": 722.92,
+      "change": -8.83673,
+      "dollarVol": 602757769,
       "crypto": true
     },
     {
-      "sym": "USD1",
-      "price": 0.999082,
-      "change": 0.00942,
-      "dollarVol": 516880595,
+      "sym": "BNB",
+      "price": 444.18,
+      "change": -0.23201,
+      "dollarVol": 516462914,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 26.01,
-      "change": -0.8387342737323632,
+      "price": 25.95,
+      "change": -1.0674799847502903,
       "dollarVol": 0,
       "crypto": false
     }
