@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:51:03.467Z",
+  "generatedAt": "2026-12-11T10:01:03.941Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,44 +8,37 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 46692,
-      "change": -2.51064,
-      "dollarVol": 30177262718,
+      "price": 46831,
+      "change": -1.94522,
+      "dollarVol": 30234526067,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1448.96,
-      "change": -0.87046,
-      "dollarVol": 8930404825,
+      "price": 1453.12,
+      "change": -0.46287,
+      "dollarVol": 8896492328,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 57.2,
-      "change": -4.34053,
-      "dollarVol": 2463824757,
+      "price": 57.28,
+      "change": -3.87617,
+      "dollarVol": 2351558426,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.780673,
-      "change": -2.58089,
-      "dollarVol": 1072950094,
+      "price": 0.781814,
+      "change": -2.15818,
+      "dollarVol": 1141244765,
       "crypto": true
     },
     {
       "sym": "HYPE",
-      "price": 58.99,
-      "change": -5.81977,
-      "dollarVol": 784142259,
-      "crypto": true
-    },
-    {
-      "sym": "ZEC",
-      "price": 719.27,
-      "change": -8.09198,
-      "dollarVol": 606197306,
+      "price": 59.18,
+      "change": -4.78146,
+      "dollarVol": 786377387,
       "crypto": true
     },
     {
@@ -56,10 +49,17 @@
       "crypto": true
     },
     {
+      "sym": "ZEC",
+      "price": 720.06,
+      "change": -7.59061,
+      "dollarVol": 589533359,
+      "crypto": true
+    },
+    {
       "sym": "USD1",
-      "price": 0.998936,
-      "change": -0.01995,
-      "dollarVol": 516358490,
+      "price": 0.998963,
+      "change": -0.00329,
+      "dollarVol": 511900737,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 27.21,
-      "change": 3.7361799466260024,
+      "price": 27.03,
+      "change": 3.049942813572248,
       "dollarVol": 0,
       "crypto": false
     }
