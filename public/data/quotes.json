@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:31:02.368Z",
+  "generatedAt": "2026-12-11T17:41:02.343Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,72 +7,72 @@
   "count": 10,
   "items": [
     {
+      "sym": "BTC",
+      "price": 46789,
+      "change": -1.62775,
+      "dollarVol": 30129348538,
+      "crypto": true
+    },
+    {
+      "sym": "SPY",
+      "price": 708.58,
+      "change": 0.7221037668798921,
+      "dollarVol": 18649004355.780003,
+      "crypto": false
+    },
+    {
       "sym": "QQQ",
-      "price": 642.65,
-      "change": 1.588681631362623,
-      "dollarVol": 224594713979.9,
+      "price": 642.21,
+      "change": 1.5191274106860597,
+      "dollarVol": 18459312400.41,
       "crypto": false
     },
     {
       "sym": "NVDA",
-      "price": 126.605,
-      "change": 0.8242414589472095,
-      "dollarVol": 143673155842.36002,
-      "crypto": false
-    },
-    {
-      "sym": "SPY",
-      "price": 709.08,
-      "change": 0.7931769722814557,
-      "dollarVol": 55898986602.36,
-      "crypto": false
-    },
-    {
-      "sym": "BTC",
-      "price": 46686,
-      "change": -1.97256,
-      "dollarVol": 30038490330,
-      "crypto": true
-    },
-    {
-      "sym": "TSLA",
-      "price": 345.855,
-      "change": -0.5792393710294036,
-      "dollarVol": 17579647444.005,
-      "crypto": false
-    },
-    {
-      "sym": "GOOGL",
-      "price": 268.22,
-      "change": -1.3824545922494267,
-      "dollarVol": 17239352071.38,
-      "crypto": false
-    },
-    {
-      "sym": "META",
-      "price": 684.14,
-      "change": 5.359287892321427,
-      "dollarVol": 11936109167.34,
+      "price": 126.47,
+      "change": 0.716731703432353,
+      "dollarVol": 17706196609.92,
       "crypto": false
     },
     {
       "sym": "AVGO",
-      "price": 345.863,
-      "change": 7.1911609744002885,
-      "dollarVol": 10428627190.24,
+      "price": 346.25,
+      "change": 7.311101469038609,
+      "dollarVol": 8797392233.75,
+      "crypto": false
+    },
+    {
+      "sym": "ETH",
+      "price": 1439.1,
+      "change": -2.16933,
+      "dollarVol": 8677387439,
+      "crypto": true
+    },
+    {
+      "sym": "META",
+      "price": 682.98,
+      "change": 5.180644962577384,
+      "dollarVol": 7464563660.940001,
+      "crypto": false
+    },
+    {
+      "sym": "GOOGL",
+      "price": 268,
+      "change": -1.4633428928597756,
+      "dollarVol": 5804986932,
       "crypto": false
     },
     {
       "sym": "WIX",
-      "price": 65.145,
-      "change": 5.412621359223299,
-      "dollarVol": 11342851.965,
+      "price": 65.115,
+      "change": 5.364077669902909,
+      "dollarVol": 11711258.325,
       "crypto": false
     },
     {
       "sym": "VIX",
-      "price": 23.25,
-      "change": -11.361036980556616,
+      "price": 23.61,
+      "change": -9.988562714449108,
       "dollarVol": 0,
       "crypto": false
     }
