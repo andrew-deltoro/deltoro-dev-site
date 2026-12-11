@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:41:02.439Z",
+  "generatedAt": "2026-12-11T22:51:02.378Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -36,9 +36,9 @@
     },
     {
       "sym": "BTC",
-      "price": 46735,
-      "change": -1.10364,
-      "dollarVol": 28225073333,
+      "price": 46789,
+      "change": -0.55405,
+      "dollarVol": 28177434558,
       "crypto": true
     },
     {
