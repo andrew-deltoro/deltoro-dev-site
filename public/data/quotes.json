@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:31:03.794Z",
+  "generatedAt": "2026-12-11T10:41:03.437Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,37 +8,37 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 46778,
-      "change": -2.28849,
-      "dollarVol": 30316601813,
+      "price": 46714,
+      "change": -2.33403,
+      "dollarVol": 30356711123,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1456.39,
-      "change": -0.57297,
-      "dollarVol": 9021961103,
+      "price": 1454.32,
+      "change": -0.72026,
+      "dollarVol": 9045569379,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 57.33,
-      "change": -4.05273,
-      "dollarVol": 2473914528,
+      "price": 57.13,
+      "change": -4.35091,
+      "dollarVol": 2471278694,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.781769,
-      "change": -2.18088,
-      "dollarVol": 1139492598,
+      "price": 0.779102,
+      "change": -2.46959,
+      "dollarVol": 1135331450,
       "crypto": true
     },
     {
       "sym": "HYPE",
-      "price": 59.16,
-      "change": -5.36453,
-      "dollarVol": 777952999,
+      "price": 59,
+      "change": -5.6034,
+      "dollarVol": 781158226,
       "crypto": true
     },
     {
@@ -50,16 +50,16 @@
     },
     {
       "sym": "ZEC",
-      "price": 723.32,
-      "change": -7.3265,
-      "dollarVol": 599806906,
+      "price": 720.1,
+      "change": -7.9485,
+      "dollarVol": 597385104,
       "crypto": true
     },
     {
-      "sym": "USD1",
-      "price": 0.999086,
-      "change": 0.00102,
-      "dollarVol": 511857921,
+      "sym": "BNB",
+      "price": 442.47,
+      "change": -0.55467,
+      "dollarVol": 520132068,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 26.42,
-      "change": 0.7243614182234132,
+      "price": 25.79,
+      "change": -1.67746854746474,
       "dollarVol": 0,
       "crypto": false
     }
