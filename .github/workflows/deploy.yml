@@ -10,9 +10,12 @@ permissions:
   pages: write
   id-token: write
 
+# Serialise Pages deployments. cancel-in-progress MUST stay false: cancelling a
+# deploy mid-flight is what wedges Pages and makes the next run fail with
+# "Deployment failed, try again later." (20:11 cancelled -> 20:21 and 20:31 failed)
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
