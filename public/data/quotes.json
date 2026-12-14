@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:51:02.539Z",
+  "generatedAt": "2026-12-14T09:01:02.697Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,66 +7,66 @@
   "count": 10,
   "items": [
     {
-      "sym": "SPY",
-      "price": 705.29,
-      "change": 0.25444207533759255,
-      "dollarVol": 38792690655.72,
-      "crypto": false
-    },
-    {
-      "sym": "QQQ",
-      "price": 640.57,
-      "change": 1.259879860891563,
-      "dollarVol": 31442286207.920002,
-      "crypto": false
-    },
-    {
-      "sym": "NVDA",
-      "price": 127.53,
-      "change": 1.5608823763637876,
-      "dollarVol": 29019752853.39,
-      "crypto": false
-    },
-    {
       "sym": "BTC",
-      "price": 46943,
-      "change": -2.97607,
-      "dollarVol": 18837276474,
+      "price": 47034,
+      "change": -2.49726,
+      "dollarVol": 18958478365,
       "crypto": true
     },
     {
-      "sym": "AVGO",
-      "price": 350.8,
-      "change": 8.721254571375436,
-      "dollarVol": 15315186408.800001,
-      "crypto": false
+      "sym": "ETH",
+      "price": 1472.1,
+      "change": -0.8549,
+      "dollarVol": 7530009502,
+      "crypto": true
     },
     {
-      "sym": "META",
-      "price": 687.34,
-      "change": 5.85209597437398,
-      "dollarVol": 11722134866.980001,
-      "crypto": false
+      "sym": "SOL",
+      "price": 57.39,
+      "change": -0.78819,
+      "dollarVol": 1719258247,
+      "crypto": true
     },
     {
-      "sym": "TSLA",
-      "price": 349.17,
-      "change": 0.37370282001897587,
-      "dollarVol": 10668776917.26,
-      "crypto": false
+      "sym": "XRP",
+      "price": 0.777883,
+      "change": -1.32467,
+      "dollarVol": 774144321,
+      "crypto": true
     },
     {
-      "sym": "GOOGL",
-      "price": 268.85,
-      "change": -1.150819913228912,
-      "dollarVol": 8781096431.900002,
-      "crypto": false
+      "sym": "HYPE",
+      "price": 61.54,
+      "change": 0.79258,
+      "dollarVol": 555077056,
+      "crypto": true
+    },
+    {
+      "sym": "BNB",
+      "price": 445.56,
+      "change": -1.81557,
+      "dollarVol": 397400040,
+      "crypto": true
+    },
+    {
+      "sym": "ZEC",
+      "price": 710.13,
+      "change": -2.4255,
+      "dollarVol": 378364400,
+      "crypto": true
+    },
+    {
+      "sym": "RLUSD",
+      "price": 0.999914,
+      "change": 0.00354,
+      "dollarVol": 357831531,
+      "crypto": true
     },
     {
       "sym": "WIX",
       "price": 65.94,
       "change": 6.699029126213593,
-      "dollarVol": 25556299.86,
+      "dollarVol": 0,
       "crypto": false
     },
     {
