@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:01:02.965Z",
+  "generatedAt": "2026-12-16T21:11:03.636Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -10,7 +10,7 @@
       "sym": "SPY",
       "price": 696.1,
       "change": 1.0935707335492357,
-      "dollarVol": 38145949352.5,
+      "dollarVol": 38120450513.4,
       "crypto": false
     },
     {
@@ -23,8 +23,8 @@
     {
       "sym": "BTC",
       "price": 43794,
-      "change": -3.54051,
-      "dollarVol": 33622609634,
+      "change": -3.43851,
+      "dollarVol": 33499745838,
       "crypto": true
     },
     {
@@ -43,9 +43,9 @@
     },
     {
       "sym": "AAPL",
-      "price": 326.4,
-      "change": -0.390625000000009,
-      "dollarVol": 12107024313.599998,
+      "price": 326.57,
+      "change": -0.33874511718750416,
+      "dollarVol": 12114646132.53,
       "crypto": false
     },
     {
@@ -57,22 +57,22 @@
     },
     {
       "sym": "ETH",
-      "price": 1353.29,
-      "change": -3.56568,
-      "dollarVol": 10005233439,
+      "price": 1351.06,
+      "change": -3.66859,
+      "dollarVol": 9978658302,
       "crypto": true
     },
     {
       "sym": "WIX",
       "price": 58.65,
       "change": -1.7423353995644149,
-      "dollarVol": 45727997.4,
+      "dollarVol": 48086137.949999996,
       "crypto": false
     },
     {
       "sym": "VIX",
-      "price": 23.49,
-      "change": -4.550995530272251,
+      "price": 23.44,
+      "change": -4.754164973587964,
       "dollarVol": 0,
       "crypto": false
     }
