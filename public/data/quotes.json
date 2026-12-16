@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:11:04.707Z",
+  "generatedAt": "2026-12-16T12:21:02.565Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,58 +8,58 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 43978,
-      "change": -3.24806,
-      "dollarVol": 31966260854,
+      "price": 43917,
+      "change": -3.35202,
+      "dollarVol": 32265419260,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1372.17,
-      "change": -1.26954,
-      "dollarVol": 9419046782,
+      "price": 1367.9,
+      "change": -1.56304,
+      "dollarVol": 9409660033,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 55.21,
-      "change": -1.07503,
-      "dollarVol": 2219109319,
+      "price": 55.13,
+      "change": -1.31489,
+      "dollarVol": 2213774407,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.735921,
-      "change": -2.01489,
-      "dollarVol": 1187805173,
+      "price": 0.734095,
+      "change": -2.23982,
+      "dollarVol": 1187357879,
       "crypto": true
     },
     {
       "sym": "HYPE",
-      "price": 63.57,
-      "change": 3.84973,
-      "dollarVol": 1007417668,
+      "price": 63.63,
+      "change": 3.91913,
+      "dollarVol": 1008265525,
       "crypto": true
     },
     {
       "sym": "USD1",
-      "price": 0.998984,
-      "change": 0.02854,
-      "dollarVol": 701863790,
+      "price": 0.998964,
+      "change": 0.02152,
+      "dollarVol": 702597645,
       "crypto": true
     },
     {
       "sym": "ZEC",
-      "price": 614.73,
-      "change": -2.53191,
-      "dollarVol": 574389476,
+      "price": 614.44,
+      "change": -2.58762,
+      "dollarVol": 574995401,
       "crypto": true
     },
     {
       "sym": "BNB",
-      "price": 426.8,
-      "change": -0.85998,
-      "dollarVol": 531772925,
+      "price": 426.11,
+      "change": -1.08163,
+      "dollarVol": 537110724,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 24.6,
-      "change": -3.1496062992125875,
+      "price": 24.62,
+      "change": -3.070866141732274,
       "dollarVol": 0,
       "crypto": false
     }
