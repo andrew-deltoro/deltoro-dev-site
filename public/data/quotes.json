@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:11:03.097Z",
+  "generatedAt": "2026-12-17T02:21:02.548Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -10,57 +10,57 @@
       "sym": "SPY",
       "price": 696.15,
       "change": 1.1008321594028097,
-      "dollarVol": 39843785340.45,
+      "dollarVol": 38229309764.1,
       "crypto": false
+    },
+    {
+      "sym": "BTC",
+      "price": 44813,
+      "change": 0.48569,
+      "dollarVol": 34166215372,
+      "crypto": true
     },
     {
       "sym": "NVDA",
       "price": 123.28,
       "change": 3.4054688810602265,
-      "dollarVol": 35914455512.48,
+      "dollarVol": 32705716275.68,
       "crypto": false
-    },
-    {
-      "sym": "BTC",
-      "price": 44837,
-      "change": 0.51247,
-      "dollarVol": 34149018267,
-      "crypto": true
     },
     {
       "sym": "QQQ",
       "price": 638.94,
       "change": 1.9807511212551805,
-      "dollarVol": 28589738968.38,
-      "crypto": false
-    },
-    {
-      "sym": "AMD",
-      "price": 454.45,
-      "change": 9.297962913970986,
-      "dollarVol": 12648186504.75,
+      "dollarVol": 27696118762.260002,
       "crypto": false
     },
     {
       "sym": "AAPL",
       "price": 326.57,
       "change": -0.33874511718750416,
-      "dollarVol": 12114646132.53,
+      "dollarVol": 12113330055.43,
       "crypto": false
     },
     {
-      "sym": "MSFT",
-      "price": 422.29,
-      "change": 0.002368096997264315,
-      "dollarVol": 11634953927.630001,
+      "sym": "AMD",
+      "price": 454.45,
+      "change": 9.297962913970986,
+      "dollarVol": 11556352656.199999,
       "crypto": false
     },
     {
       "sym": "ETH",
-      "price": 1388.59,
-      "change": 0.04696,
-      "dollarVol": 10351444621,
+      "price": 1388.51,
+      "change": 0.18032,
+      "dollarVol": 10342856593,
       "crypto": true
+    },
+    {
+      "sym": "AVGO",
+      "price": 360.68,
+      "change": 3.0661523074725014,
+      "dollarVol": 9326294281.08,
+      "crypto": false
     },
     {
       "sym": "WIX",
