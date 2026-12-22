@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:19:09.252Z",
+  "generatedAt": "2026-12-22T22:21:02.923Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,60 +7,60 @@
   "count": 10,
   "items": [
     {
+      "sym": "BTC",
+      "price": 48864,
+      "change": 8.63246,
+      "dollarVol": 31087063704,
+      "crypto": true
+    },
+    {
       "sym": "SPY",
       "price": 728.7,
       "change": -0.38005140263574844,
-      "dollarVol": 79113825142.8,
-      "crypto": false
-    },
-    {
-      "sym": "QQQ",
-      "price": 669.19,
-      "change": -1.2979542471127825,
-      "dollarVol": 76275150831.33,
+      "dollarVol": 27033942925.5,
       "crypto": false
     },
     {
       "sym": "NVDA",
       "price": 134.93,
       "change": -4.602658371040717,
-      "dollarVol": 74392946982.57,
+      "dollarVol": 26471472240.58,
       "crypto": false
     },
     {
-      "sym": "BTC",
-      "price": 48643,
-      "change": 8.1323,
-      "dollarVol": 29731629629,
+      "sym": "QQQ",
+      "price": 669.19,
+      "change": -1.2979542471127825,
+      "dollarVol": 24335780938.940002,
+      "crypto": false
+    },
+    {
+      "sym": "ETH",
+      "price": 1567.44,
+      "change": 5.74727,
+      "dollarVol": 10731734098,
       "crypto": true
     },
     {
-      "sym": "META",
-      "price": 732.04,
-      "change": 1.3218176030118,
-      "dollarVol": 21335630093.719997,
+      "sym": "AAPL",
+      "price": 341.54,
+      "change": -0.13742288237185185,
+      "dollarVol": 10222330452.480001,
       "crypto": false
     },
     {
       "sym": "AMD",
       "price": 475.64,
       "change": -5.802669624113759,
-      "dollarVol": 17477202019.64,
+      "dollarVol": 9775170158.6,
       "crypto": false
     },
     {
-      "sym": "AAPL",
-      "price": 341.54,
-      "change": -0.13742288237185185,
-      "dollarVol": 13953156645.62,
+      "sym": "AMZN",
+      "price": 272.83,
+      "change": 1.1905644981826198,
+      "dollarVol": 9262039933.58,
       "crypto": false
-    },
-    {
-      "sym": "ETH",
-      "price": 1564.28,
-      "change": 5.49525,
-      "dollarVol": 10653676112,
-      "crypto": true
     },
     {
       "sym": "WIX",
