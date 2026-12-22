@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:51:03.207Z",
+  "generatedAt": "2026-12-22T12:01:03.592Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,30 +8,30 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 45408,
-      "change": 0.66867,
-      "dollarVol": 23986990146,
+      "price": 45241,
+      "change": 0.2741,
+      "dollarVol": 23888746176,
       "crypto": true
     },
     {
       "sym": "ETH",
-      "price": 1472.63,
-      "change": -1.45194,
-      "dollarVol": 8318207023,
+      "price": 1466.57,
+      "change": -1.88938,
+      "dollarVol": 8306334208,
       "crypto": true
     },
     {
       "sym": "SOL",
-      "price": 57.56,
-      "change": -0.5137,
-      "dollarVol": 1976229770,
+      "price": 57.34,
+      "change": -0.88561,
+      "dollarVol": 1967998920,
       "crypto": true
     },
     {
       "sym": "XRP",
-      "price": 0.745577,
-      "change": -1.65351,
-      "dollarVol": 983043446,
+      "price": 0.743572,
+      "change": -1.94425,
+      "dollarVol": 979057277,
       "crypto": true
     },
     {
@@ -43,23 +43,23 @@
     },
     {
       "sym": "HYPE",
-      "price": 65.84,
-      "change": -0.76476,
-      "dollarVol": 565556597,
+      "price": 65.9,
+      "change": -0.74804,
+      "dollarVol": 557605707,
       "crypto": true
     },
     {
       "sym": "USD1",
-      "price": 0.999192,
-      "change": 0.02387,
-      "dollarVol": 558341391,
+      "price": 0.999197,
+      "change": 0.02565,
+      "dollarVol": 557273686,
       "crypto": true
     },
     {
       "sym": "ZEC",
-      "price": 615.92,
-      "change": -5.16308,
-      "dollarVol": 428177592,
+      "price": 615.26,
+      "change": -5.0257,
+      "dollarVol": 428050248,
       "crypto": true
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "sym": "VIX",
-      "price": 17.74,
-      "change": 4.352941176470579,
+      "price": 17.73,
+      "change": 4.294117647058826,
       "dollarVol": 0,
       "crypto": false
     }
