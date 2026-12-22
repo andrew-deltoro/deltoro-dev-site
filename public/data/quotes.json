@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-22T02:41:02.311Z",
+  "generatedAt": "2026-12-22T02:50:22.516Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
   },
   "count": 10,
   "items": [
+    {
+      "sym": "QQQ",
+      "price": 677.99,
+      "change": 0.18781798649069378,
+      "dollarVol": 32689641082.79,
+      "crypto": false
+    },
     {
       "sym": "NVDA",
       "price": 141.44,
@@ -17,35 +24,28 @@
       "sym": "SPY",
       "price": 731.48,
       "change": 0.5622843316515256,
-      "dollarVol": 26802659012.32,
-      "crypto": false
-    },
-    {
-      "sym": "QQQ",
-      "price": 677.99,
-      "change": 0.18781798649069378,
-      "dollarVol": 26538400530.39,
+      "dollarVol": 26802556605.12,
       "crypto": false
     },
     {
       "sym": "BTC",
-      "price": 45422,
-      "change": -0.91522,
-      "dollarVol": 22764653653,
+      "price": 45435,
+      "change": -0.64597,
+      "dollarVol": 22796599229,
       "crypto": true
+    },
+    {
+      "sym": "MSFT",
+      "price": 458.76,
+      "change": 1.4619042353201404,
+      "dollarVol": 14470867616.88,
+      "crypto": false
     },
     {
       "sym": "TSLA",
       "price": 391.54,
       "change": -0.4550886024457742,
       "dollarVol": 9267367699.26,
-      "crypto": false
-    },
-    {
-      "sym": "MSFT",
-      "price": 458.76,
-      "change": 1.4619042353201404,
-      "dollarVol": 9080832150.48,
       "crypto": false
     },
     {
