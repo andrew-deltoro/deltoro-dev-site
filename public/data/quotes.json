@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:11:02.951Z",
+  "generatedAt": "2026-12-23T02:21:02.371Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,58 +8,58 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 46833,
-      "change": 4.05176,
-      "dollarVol": 34940796585,
+      "price": 46959,
+      "change": 4.16166,
+      "dollarVol": 35378741423,
       "crypto": true
     },
     {
       "sym": "SPY",
       "price": 728.7,
       "change": -0.38005140263574844,
-      "dollarVol": 27033942925.5,
-      "crypto": false
-    },
-    {
-      "sym": "NVDA",
-      "price": 134.93,
-      "change": -4.602658371040717,
-      "dollarVol": 26471472240.58,
+      "dollarVol": 25613833419.300003,
       "crypto": false
     },
     {
       "sym": "QQQ",
       "price": 669.19,
       "change": -1.2979542471127825,
-      "dollarVol": 24335780938.940002,
+      "dollarVol": 23693604800.86,
+      "crypto": false
+    },
+    {
+      "sym": "NVDA",
+      "price": 134.93,
+      "change": -4.602658371040717,
+      "dollarVol": 23568065231.9,
       "crypto": false
     },
     {
       "sym": "ETH",
-      "price": 1509.07,
-      "change": 1.64564,
-      "dollarVol": 12155937598,
+      "price": 1514.59,
+      "change": 1.80983,
+      "dollarVol": 12336502154,
       "crypto": true
-    },
-    {
-      "sym": "AAPL",
-      "price": 341.54,
-      "change": -0.13742288237185185,
-      "dollarVol": 10222330452.480001,
-      "crypto": false
     },
     {
       "sym": "AMD",
       "price": 475.64,
       "change": -5.802669624113759,
-      "dollarVol": 9775170158.6,
+      "dollarVol": 9671597646.039999,
       "crypto": false
     },
     {
-      "sym": "AMZN",
-      "price": 272.83,
-      "change": 1.1905644981826198,
-      "dollarVol": 9262039933.58,
+      "sym": "AAPL",
+      "price": 341.54,
+      "change": -0.13742288237185185,
+      "dollarVol": 7421988321.46,
+      "crypto": false
+    },
+    {
+      "sym": "META",
+      "price": 732.04,
+      "change": 1.3218176030118,
+      "dollarVol": 7265750285.839999,
       "crypto": false
     },
     {
