@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:51:02.862Z",
+  "generatedAt": "2026-12-28T16:01:03.084Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -8,71 +8,71 @@
   "items": [
     {
       "sym": "BTC",
-      "price": 48568,
-      "change": -2.67856,
-      "dollarVol": 22878572898,
+      "price": 48510,
+      "change": -2.79583,
+      "dollarVol": 22813169976,
       "crypto": true
     },
     {
       "sym": "QQQ",
-      "price": 674.815,
-      "change": -0.8849362552141438,
-      "dollarVol": 7571180016.97,
+      "price": 674.464,
+      "change": -0.9364902179660385,
+      "dollarVol": 7783336142.848001,
       "crypto": false
     },
     {
       "sym": "ETH",
-      "price": 1539.73,
-      "change": -3.545,
-      "dollarVol": 7371599546,
+      "price": 1539.89,
+      "change": -3.63882,
+      "dollarVol": 7390299409,
       "crypto": true
     },
     {
       "sym": "NVDA",
-      "price": 139.615,
-      "change": -1.5617288302897858,
-      "dollarVol": 6683142617.165,
+      "price": 139.569,
+      "change": -1.5941620249594755,
+      "dollarVol": 7031988528.830999,
       "crypto": false
     },
     {
       "sym": "SPY",
-      "price": 736.212,
-      "change": -0.5428042635397146,
-      "dollarVol": 5535979999.752,
+      "price": 736,
+      "change": -0.5714440106453423,
+      "dollarVol": 5836077408,
       "crypto": false
     },
     {
       "sym": "TSLA",
-      "price": 382.18,
-      "change": -2.8816832689570986,
-      "dollarVol": 3354083147.66,
+      "price": 382.51,
+      "change": -2.797824761130309,
+      "dollarVol": 3499038530.74,
       "crypto": false
     },
     {
       "sym": "AVGO",
-      "price": 396.74,
-      "change": -0.4116672523721036,
-      "dollarVol": 2347035682.2200003,
+      "price": 396.52,
+      "change": -0.46689090817812484,
+      "dollarVol": 2407120259.7999997,
       "crypto": false
     },
     {
       "sym": "AMD",
-      "price": 471,
-      "change": -2.099355643317402,
-      "dollarVol": 2032828464,
+      "price": 470.6,
+      "change": -2.1824984410725423,
+      "dollarVol": 2173602103.4,
       "crypto": false
     },
     {
       "sym": "WIX",
-      "price": 58.56,
-      "change": -1.0309278350515454,
-      "dollarVol": 4401955.2,
+      "price": 58.45,
+      "change": -1.2168328544870692,
+      "dollarVol": 4693476.55,
       "crypto": false
     },
     {
       "sym": "VIX",
-      "price": 16.09,
-      "change": 8.56950067476383,
+      "price": 16.26,
+      "change": 9.716599190283409,
       "dollarVol": 0,
       "crypto": false
     }
