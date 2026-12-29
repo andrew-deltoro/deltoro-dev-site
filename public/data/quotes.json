@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:01:02.992Z",
+  "generatedAt": "2026-12-29T21:11:02.789Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -10,35 +10,35 @@
       "sym": "SPY",
       "price": 736.23,
       "change": -0.318178125592356,
-      "dollarVol": 21897731591.34,
+      "dollarVol": 21779493053.34,
       "crypto": false
     },
     {
       "sym": "BTC",
-      "price": 47927,
-      "change": -1.41833,
-      "dollarVol": 21452302263,
+      "price": 48080,
+      "change": -1.28049,
+      "dollarVol": 21558640451,
       "crypto": true
     },
     {
       "sym": "NVDA",
       "price": 140.11,
       "change": -1.2266478674656192,
-      "dollarVol": 16975809564.350002,
+      "dollarVol": 18320552558.61,
       "crypto": false
     },
     {
       "sym": "QQQ",
       "price": 674.72,
       "change": -0.5820207169905744,
-      "dollarVol": 14297616375.68,
+      "dollarVol": 14915266533.92,
       "crypto": false
     },
     {
       "sym": "ETH",
-      "price": 1533.75,
-      "change": -1.25404,
-      "dollarVol": 6926143154,
+      "price": 1538.94,
+      "change": -1.22389,
+      "dollarVol": 6922442002,
       "crypto": true
     },
     {
@@ -49,6 +49,13 @@
       "crypto": false
     },
     {
+      "sym": "GOOGL",
+      "price": 285.55,
+      "change": -1.5887786049076418,
+      "dollarVol": 5979118314.7,
+      "crypto": false
+    },
+    {
       "sym": "TSLA",
       "price": 384.24,
       "change": -0.4120985926444224,
@@ -56,23 +63,16 @@
       "crypto": false
     },
     {
-      "sym": "GOOGL",
-      "price": 285.55,
-      "change": -1.5887786049076418,
-      "dollarVol": 5088258568.05,
-      "crypto": false
-    },
-    {
       "sym": "WIX",
       "price": 57.64,
       "change": -1.182924738556485,
-      "dollarVol": 18961600.24,
+      "dollarVol": 21490785.8,
       "crypto": false
     },
     {
       "sym": "VIX",
-      "price": 15.57,
-      "change": 0.9073233959818572,
+      "price": 15.55,
+      "change": 0.7777057679844523,
       "dollarVol": 0,
       "crypto": false
     }
