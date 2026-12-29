@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:57:16.704Z",
+  "generatedAt": "2026-12-29T04:01:03.019Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -7,18 +7,18 @@
   "count": 10,
   "items": [
     {
+      "sym": "BTC",
+      "price": 49097,
+      "change": 1.10265,
+      "dollarVol": 22481444459,
+      "crypto": true
+    },
+    {
       "sym": "SPY",
       "price": 738.58,
       "change": -0.22290369209569688,
-      "dollarVol": 35858515442.44,
+      "dollarVol": 21452335283.24,
       "crypto": false
-    },
-    {
-      "sym": "BTC",
-      "price": 49115,
-      "change": 1.1308,
-      "dollarVol": 22473000898,
-      "crypto": true
     },
     {
       "sym": "NVDA",
@@ -35,13 +35,6 @@
       "crypto": false
     },
     {
-      "sym": "AVGO",
-      "price": 404.12,
-      "change": 1.4408353833023768,
-      "dollarVol": 8309728411.24,
-      "crypto": false
-    },
-    {
       "sym": "TSLA",
       "price": 385.83,
       "change": -1.9541573490546853,
@@ -50,9 +43,9 @@
     },
     {
       "sym": "ETH",
-      "price": 1582.33,
-      "change": 1.15608,
-      "dollarVol": 7189549685,
+      "price": 1581.66,
+      "change": 1.16353,
+      "dollarVol": 7193047310,
       "crypto": true
     },
     {
@@ -60,6 +53,13 @@
       "price": 484.13,
       "change": 0.6298066929952136,
       "dollarVol": 6293392260.05,
+      "crypto": false
+    },
+    {
+      "sym": "META",
+      "price": 729.11,
+      "change": -1.0557885166035599,
+      "dollarVol": 5387068606.940001,
       "crypto": false
     },
     {
