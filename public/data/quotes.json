@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:49:39.956Z",
+  "generatedAt": "2027-01-01T19:06:37.213Z",
   "source": {
     "stocks": "yahoo",
     "crypto": "coingecko"
@@ -14,18 +14,18 @@
       "crypto": false
     },
     {
-      "sym": "BTC",
-      "price": 49489,
-      "change": -3.03928,
-      "dollarVol": 22022141586,
-      "crypto": true
-    },
-    {
       "sym": "QQQ",
       "price": 662.52,
       "change": -1.0617803861834167,
       "dollarVol": 20408422434.72,
       "crypto": false
+    },
+    {
+      "sym": "BTC",
+      "price": 48943,
+      "change": -0.41434,
+      "dollarVol": 16310119855,
+      "crypto": true
     },
     {
       "sym": "NVDA",
@@ -42,13 +42,6 @@
       "crypto": false
     },
     {
-      "sym": "ETH",
-      "price": 1615.9,
-      "change": -1.45486,
-      "dollarVol": 7466415340,
-      "crypto": true
-    },
-    {
       "sym": "AAPL",
       "price": 337.33,
       "change": -0.7794576151538426,
@@ -61,6 +54,13 @@
       "change": -1.4121128844731015,
       "dollarVol": 5752278934.61,
       "crypto": false
+    },
+    {
+      "sym": "ETH",
+      "price": 1611.98,
+      "change": 1.95732,
+      "dollarVol": 5483973486,
+      "crypto": true
     },
     {
       "sym": "WIX",
